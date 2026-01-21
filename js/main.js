@@ -41,6 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
         window.initIntroParticles();
     }
 
+<<<<<<< HEAD
     // --- INTRO CLICK INTERACTION ---
     const navbar = document.getElementById('navbar');
 
@@ -100,6 +101,99 @@ document.addEventListener('DOMContentLoaded', () => {
             audioControl.classList.remove('hidden');
             audioControl.style.opacity = '1';
         }
+=======
+    // --- INTRO LIFECYCLE MANAGEMENT ---
+    const navbar = document.getElementById('navbar');
+    let introExited = false;
+
+    console.log("INTRO LOADED");
+
+    const releasePage = () => {
+        if (introExited) return;
+        introExited = true;
+
+        console.log("INTRO TRANSITION STARTED");
+
+        // 0. PRE-AUDIOPLAY (UNLOCK CONTEXT IMMEDIATELY ON INTERACTION)
+        // We call start() here to satisfy browser "user interaction" policies.
+        // The actual timing is naturally synced because the home page reveal 
+        // happens shortly after, and audio takes a moment to buffer/start.
+        if (window.audioManager) {
+            window.audioManager.start();
+        }
+
+        // 1. CINEMATIC FADE OUT (800ms)
+        if (introOverlay) {
+            introOverlay.style.opacity = '0'; // Triggers CSS transition (0.6s)
+
+            // Optional: Freeze interaction during fade
+            introOverlay.style.pointerEvents = 'none';
+        }
+
+        // 2. DELAYED CLEANUP & HOME REVEAL (After transition)
+        setTimeout(() => {
+            console.log("INTRO EXIT COMPLETE - REVEALING HOME");
+
+            // A. DESTROY INTRO DOM
+            if (introOverlay) {
+                introOverlay.style.display = 'none';
+                if (introOverlay.parentNode) {
+                    introOverlay.parentNode.removeChild(introOverlay);
+                }
+            }
+
+            // B. RESTORE BODY STATE
+            document.body.style.overflow = 'auto';
+            document.body.style.pointerEvents = '';
+            console.log("BODY STATE RESTORED");
+
+            // C. REVEAL HOME CONTENT
+            if (mainContent) {
+                mainContent.classList.remove('hidden');
+                mainContent.style.visibility = 'visible';
+                mainContent.style.opacity = '1';
+                // Note: The CSS fade-in on mainContent (if any) will start now
+            }
+
+            if (navbar) navbar.classList.remove('hidden');
+            if (audioControl) audioControl.classList.remove('hidden');
+
+            console.log("HOME REVEALED");
+
+            // D. START ATMOSPHERE
+            requestAnimationFrame(() => {
+                if (window.initHeroEcho) window.initHeroEcho();
+                if (window.initAtmosphere) window.initAtmosphere();
+            });
+
+        }, 800); // 800ms delay matches/exceeds CSS transition
+    };
+
+    if (introOverlay) {
+        // A. Click Interaction
+        introOverlay.addEventListener('click', (e) => {
+            e.stopPropagation();
+            releasePage();
+        });
+
+        // B. "Enter" Key Interaction
+        document.addEventListener('keydown', (e) => {
+            if (!introExited && e.key === 'Enter') {
+                releasePage();
+            }
+        });
+
+        // C. Failsafe (Extended for safety)
+        setTimeout(() => {
+            if (!introExited) {
+                console.log("FAILSAFE TRIGGERED");
+                releasePage();
+            }
+        }, 4000);
+    } else {
+        // Subpage or Intro already gone
+        releasePage();
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
     }
 
     // --- NAVBAR ACTIVE STATE ---

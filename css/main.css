@@ -234,7 +234,22 @@
     width: 100%;
     height: 100%;
     opacity: 0.15;
+<<<<<<< HEAD
     pointer-events: none;
+=======
+    pointer-events: none !important;
+}
+
+canvas,
+.particles,
+.fog,
+.overlay,
+.lightning,
+.intro-screen,
+.hero-echo,
+#ash-canvas {
+    pointer-events: none !important;
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 }
 
 #ash-canvas {
@@ -388,6 +403,85 @@
     transition: background-color 0.1s ease-out;
 }
 
+<<<<<<< HEAD
+=======
+/* --- GALLERY CARD (Netflix Style) --- */
+.gallery-card {
+    position: relative;
+    width: 300px;
+    height: 180px;
+    border-radius: 8px;
+    /* Slightly sharper than 12px for premium feel */
+    overflow: hidden;
+    margin-right: 12px;
+    flex-shrink: 0;
+    transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1), z-index 0s 0.1s;
+    /* Delay z-index reset */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    background: #111;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+/* Hover State */
+.gallery-card:hover {
+    transform: scale(1.15);
+    /* Netflix-like expansion */
+    z-index: 100;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 15px rgba(220, 20, 60, 0.5);
+    /* Red glow */
+    border: 1px solid rgba(220, 20, 60, 0.8);
+    /* Subtle red border */
+    transition-delay: 0.1s;
+    /* Prevent flickering on quick movements */
+}
+
+/* Overlay & Text */
+.gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    /* Fade from bottom up */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 15px;
+    pointer-events: none;
+}
+
+.gallery-card:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-text h3 {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #fff;
+    font-family: 'Cinzel', serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 0 5px rgba(255, 0, 0, 0.7);
+}
+
+.gallery-text p {
+    margin: 3px 0 0 0;
+    font-size: 0.7rem;
+    color: #aaa;
+    font-family: 'Orbitron', sans-serif;
+}
+
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 /* --- PARTICLES --- */
 .particles {
     position: absolute;
@@ -544,15 +638,29 @@
     margin-bottom: 60px;
     opacity: 0;
     /* Hidden initially for scroll reveal */
+<<<<<<< HEAD
     transform: translateY(50px);
     transition: all 0.8s ease-out;
+=======
+    transform: translateY(50px) scale(0.95);
+    transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+    filter: blur(10px);
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
     z-index: 5;
     /* Ensure nodes are above background effects */
 }
 
+<<<<<<< HEAD
 .event-node.visible {
     opacity: 1;
     transform: translateY(0);
+=======
+.event-node.visible,
+.event-node.reveal {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 }
 
 .event-node.left {

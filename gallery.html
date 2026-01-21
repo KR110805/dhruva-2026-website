@@ -14,6 +14,10 @@
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/logo.css">
     <link rel="stylesheet" href="css/main.css">
+<<<<<<< HEAD
+=======
+    <link rel="stylesheet" href="css/gallery-polish.css">
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
     <style>
         /* --- SCOPED GALLERY STYLES --- */
         body {
@@ -30,7 +34,11 @@
         .hero-slideshow {
             position: relative;
             width: 100vw;
+<<<<<<< HEAD
             height: 80vh;
+=======
+            height: 60vh;
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
             overflow: hidden;
             background: #000;
             margin-bottom: -100px;
@@ -259,6 +267,224 @@
                 font-size: 1.2rem;
             }
         }
+<<<<<<< HEAD
+=======
+
+        /* --- COMMUNITY GALLERY STYLES --- */
+        .community-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .community-grid .gallery-item {
+            /* Override flex styles from carousel */
+            flex: none;
+            width: 100%;
+            aspect-ratio: 16/9;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .community-grid .photo-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+            color: #fff;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+        }
+
+        .community-grid .gallery-item:hover .photo-info {
+            opacity: 1;
+        }
+
+        .community-grid h4 {
+            margin: 0;
+            font-family: var(--font-heading);
+            color: var(--accent-red);
+            font-size: 1.1rem;
+        }
+
+        .community-grid p {
+            margin: 5px 0 0;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        /* --- UPLOAD SECTION STYLES --- */
+        .upload-section {
+            padding: 50px 20px;
+            background: linear-gradient(to top, #000, #111);
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+
+        .upload-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+        }
+
+        .upload-container h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 0 0 10px var(--accent-red);
+        }
+
+        .upload-subtitle {
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        .upload-form .form-group {
+            margin-bottom: 20px;
+        }
+
+        .upload-form input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid #444;
+            color: #fff;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        .upload-form input[type="text"]:focus {
+            outline: none;
+            border-color: var(--accent-red);
+        }
+
+        .file-input-group {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .file-input-group input[type="file"] {
+            position: absolute;
+            top: 0;
+            right: 0;
+            min-width: 100%;
+            min-height: 100%;
+            font-size: 100px;
+            text-align: right;
+            filter: alpha(opacity=0);
+            opacity: 0;
+            outline: none;
+            background: white;
+            cursor: inherit;
+            display: block;
+        }
+
+        .file-label {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: #222;
+            border: 1px dashed #555;
+            color: #aaa;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .file-label:hover {
+            border-color: var(--accent-red);
+            color: #fff;
+        }
+
+        .upload-btn {
+            background: var(--accent-red);
+            color: #fff;
+            border: none;
+            padding: 12px 30px;
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            cursor: pointer;
+            clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+            transition: transform 0.2s, background 0.2s;
+            position: relative;
+            z-index: 10001;
+            pointer-events: auto !important;
+        }
+
+        .upload-btn:hover {
+            transform: scale(1.05);
+            background: #ff1a1a;
+            box-shadow: 0 0 15px var(--accent-red);
+        }
+
+        .status-msg {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            height: 20px;
+        }
+
+        /* --- ADMIN PANEL --- */
+        .admin-panel {
+            max-width: 800px;
+            margin: 30px auto;
+            background: #1a1a1a;
+            padding: 20px;
+            border: 1px solid #444;
+        }
+
+        .admin-card {
+            display: flex;
+            align-items: center;
+            background: #000;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #333;
+        }
+
+        .admin-card img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        .admin-details {
+            flex-grow: 1;
+            text-align: left;
+            color: #ddd;
+        }
+
+        .admin-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-approve {
+            background: green;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        .btn-reject {
+            background: red;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
     </style>
 </head>
 
@@ -299,6 +525,7 @@
         </section>
 
         <!-- SECTION 2: NETFLIX ROWS -->
+<<<<<<< HEAD
         <div class="gallery-rows-container">
             <!-- Row 1 -->
             <section class="gallery-row" id="row-day1">
@@ -340,6 +567,64 @@
                 </div>
             </section>
         </div>
+=======
+        <section>
+            <h2>Event Moments</h2>
+
+            <div id="previous-gallery" style="
+                 display:flex;
+                 overflow-x:auto;
+                 min-height:200px;
+                 padding:20px;
+                 gap:16px;
+                 position:relative;
+                 z-index:10;
+               ">
+            </div>
+        </section>
+
+        <!-- SECTION 3: COMMUNITY CAPTURES (DYNAMIC) -->
+        <section class="gallery-row" id="community-gallery">
+            <h2 class="row-title" style="margin-left: 4%;">Community Captures</h2>
+            <div id="gallery-grid" class="community-grid">
+                <!-- Dynamic Content Loading -->
+                <div class="loading-state">Loading memories...</div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: UPLOAD & ADMIN -->
+        <section class="upload-section">
+            <div class="upload-container">
+                <h3>Share Your Moment</h3>
+                <p class="upload-subtitle">Be part of the legacy. Upload your Dhruva 2026 memories.</p>
+
+                <div class="upload-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="caption" placeholder="Caption (max 50 chars)" maxlength="50" required>
+                    </div>
+                    <div class="form-group file-input-group">
+                        <label for="photo" class="file-label">
+                            <span id="file-text">Choose Photo</span>
+                        </label>
+                        <input type="file" id="photo" accept="image/*" required
+                            onchange="document.getElementById('file-text').innerText = this.files[0]?.name || 'Choose Photo'">
+                    </div>
+                    <button type="button" id="upload-btn" class="upload-btn">UPLOAD MEMORY</button>
+                    <p id="msg" class="status-msg"></p>
+                </div>
+            </div>
+
+            <!-- HIDDEN ADMIN PANEL -->
+            <div id="admin-trigger" style="margin-top: 50px; opacity: 0; cursor: default;">.</div>
+            <div id="admin-section" class="admin-panel" style="display: none;">
+                <h3>Admin Panel</h3>
+                <div id="admin-list" class="admin-grid"></div>
+            </div>
+        </section>
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 
         <!-- LIGHTBOX -->
         <div id="lightbox">
@@ -401,6 +686,7 @@
     <script src="js/animations.js"></script>
     <script src="js/main.js"></script>
 
+<<<<<<< HEAD
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             /* --- GOOGLE DRIVE IMAGE DATA --- */
@@ -545,6 +831,14 @@
             populateRows();
         });
     </script>
+=======
+    <script type="module" src="./supabaseClient.js"></script>
+    <script type="module" src="./gallery-dynamic.js"></script>
+    <script type="module" src="js/gallery-hero.js"></script>
+    <script type="module" src="js/gallery-upload.js"></script>
+    <script type="module" src="js/force-render-gallery.js"></script>
+    <script type="module" src="js/gallery-safe-enhancements.js"></script>
+>>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 </body>
 
 </html>

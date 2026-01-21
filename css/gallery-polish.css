@@ -1,0 +1,54 @@
+/* Netflix-Style Gallery Polish */
+
+/* Optimize rendering performance */
+.gallery-item {
+    will-change: transform, box-shadow;
+    transform: translateZ(0);
+    /* Hardware acceleration hack */
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+        box-shadow 0.3s ease;
+    border-radius: 4px;
+    /* Ensure consistency */
+    overflow: hidden;
+}
+
+/* Hover Effects (Desktop only) */
+@media (hover: hover) {
+    .gallery-item:hover {
+        transform: scale(1.05);
+        /* Subtle zoom */
+        box-shadow: 0 0 15px rgba(229, 9, 20, 0.5);
+        /* Soft red glow */
+        z-index: 10;
+        filter: brightness(1.1);
+    }
+
+    /* Info Overlay Polish */
+    .gallery-item .photo-info {
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.6) 50%, transparent 100%);
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out;
+        padding: 20px;
+        pointer-events: none;
+        /* Let clicks pass through to image */
+    }
+
+    .gallery-item:hover .photo-info {
+        opacity: 1;
+    }
+}
+
+/* Mobile Adjustments (No hover scale to prevent layout issues on scroll) */
+@media (hover: none) {
+    .gallery-item .photo-info {
+        opacity: 1;
+        /* Always show text on mobile */
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    }
+}
+
+/* Ensure images cover efficiently */
+.gallery-item img {
+    backface-visibility: hidden;
+    /* Prevent flicker */
+}
