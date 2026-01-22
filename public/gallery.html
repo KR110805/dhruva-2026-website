@@ -10,14 +10,11 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;700&family=Orbitron:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/logo.css">
-    <link rel="stylesheet" href="css/main.css">
-<<<<<<< HEAD
-=======
-    <link rel="stylesheet" href="css/gallery-polish.css">
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="stylesheet" href="/css/animations.css">
+    <link rel="stylesheet" href="/css/logo.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/gallery-polish.css">
     <style>
         /* --- SCOPED GALLERY STYLES --- */
         body {
@@ -34,11 +31,7 @@
         .hero-slideshow {
             position: relative;
             width: 100vw;
-<<<<<<< HEAD
-            height: 80vh;
-=======
             height: 60vh;
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
             overflow: hidden;
             background: #000;
             margin-bottom: -100px;
@@ -267,8 +260,7 @@
                 font-size: 1.2rem;
             }
         }
-<<<<<<< HEAD
-=======
+
 
         /* --- COMMUNITY GALLERY STYLES --- */
         .community-grid {
@@ -484,7 +476,6 @@
             padding: 5px 10px;
             cursor: pointer;
         }
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
     </style>
 </head>
 
@@ -510,7 +501,7 @@
     <div id="audio-control" class="audio-control">
         <button id="mute-btn" aria-label="Toggle Sound"
             style="background: none; border: none; padding: 0; cursor: pointer; width: 100%; height: 100%;">
-            <img src="assets/images/audio on.png" alt="Audio On" class="sound-img on">
+            <img src="/assets/images/audio on.png" alt="Audio On" class="sound-img on">
         </button>
     </div>
 
@@ -525,49 +516,6 @@
         </section>
 
         <!-- SECTION 2: NETFLIX ROWS -->
-<<<<<<< HEAD
-        <div class="gallery-rows-container">
-            <!-- Row 1 -->
-            <section class="gallery-row" id="row-day1">
-                <h2 class="row-title">Day 1 </h2>
-                <div class="row-slider-wrapper">
-                    <div class="row-nav prev" onclick="scrollRow('slider-day1', -1)">&#10094;</div>
-                    <div class="row-slider" id="slider-day1"></div>
-                    <div class="row-nav next" onclick="scrollRow('slider-day1', 1)">&#10095;</div>
-                </div>
-            </section>
-
-            <!-- Row 2 -->
-            <section class="gallery-row" id="row-day2">
-                <h2 class="row-title">Day 2 </h2>
-                <div class="row-slider-wrapper">
-                    <div class="row-nav prev" onclick="scrollRow('slider-day2', -1)">&#10094;</div>
-                    <div class="row-slider" id="slider-day2"></div>
-                    <div class="row-nav next" onclick="scrollRow('slider-day2', 1)">&#10095;</div>
-                </div>
-            </section>
-
-            <!-- Row 3 -->
-            <section class="gallery-row" id="row-day3">
-                <h2 class="row-title">Day 3 </h2>
-                <div class="row-slider-wrapper">
-                    <div class="row-nav prev" onclick="scrollRow('slider-day3', -1)">&#10094;</div>
-                    <div class="row-slider" id="slider-day3"></div>
-                    <div class="row-nav next" onclick="scrollRow('slider-day3', 1)">&#10095;</div>
-                </div>
-            </section>
-
-            <!-- Row 4 -->
-            <section class="gallery-row" id="row-highlights">
-                <h2 class="row-title">Highlights</h2>
-                <div class="row-slider-wrapper">
-                    <div class="row-nav prev" onclick="scrollRow('slider-highlights', -1)">&#10094;</div>
-                    <div class="row-slider" id="slider-highlights"></div>
-                    <div class="row-nav next" onclick="scrollRow('slider-highlights', 1)">&#10095;</div>
-                </div>
-            </section>
-        </div>
-=======
         <section>
             <h2>Event Moments</h2>
 
@@ -624,7 +572,6 @@
                 <div id="admin-list" class="admin-grid"></div>
             </div>
         </section>
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 
         <!-- LIGHTBOX -->
         <div id="lightbox">
@@ -643,7 +590,7 @@
                         <a href="https://www.isquareit.edu.in/" target="_blank" rel="noopener noreferrer"
                             class="footer-logo-link">
                             <div class="footer-logo-circle">
-                                <img src="assets/images/I²IT-Logo-New.png" alt="Logo" loading="lazy">
+                                <img src="/assets/images/I²IT-Logo-New.png" alt="Logo" loading="lazy">
                             </div>
                         </a>
                     </div>
@@ -653,14 +600,13 @@
                 </div>
                 <div class="footer-section footer-center">
                     <h2 class="footer-title">DHRUVA 2026</h2>
-                    <p class="footer-tagline">Enter the Upside Down</p>
+                    <p class="footer-tagline">Bridging Dimensions Through Code</p>
                     <div class="footer-divider"></div>
                     <p class="footer-craft">Crafted with ❤️ by the DHRUVA Tech Team</p>
                 </div>
                 <div class="footer-section footer-right">
                     <h3>Connect With Us</h3>
                     <div class="social-icons">
-                        <!-- Icons omitted for brevity in search, but preserved in file -->
                         <a href="https://www.instagram.com/i2it.dhruva" class="social-link" aria-label="Instagram"
                             target="_blank">
                             <svg viewBox="0 0 24 24">
@@ -675,6 +621,16 @@
                         <a href="tel:+917020301029" class="footer-link-subtle">+91 7020301029</a>
                     </div>
                 </div>
+
+                <!-- NEW SECTION: PORTAL ARCHITECTS -->
+                <div class="footer-section footer-developers">
+                    <h3>PORTAL ARCHITECTS</h3>
+                    <div class="footer-dev-card">
+                        <p class="dev-role">Full-Stack Developer</p>
+                        <p class="dev-name">Kshitij Renge</p>
+                        <p class="dev-phone">📞 +91 70307 35948</p>
+                    </div>
+                </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 DHRUVA — All Rights Reserved</p>
@@ -682,163 +638,39 @@
         </footer>
     </main>
 
-    <script src="js/audio.js"></script>
-    <script src="js/animations.js"></script>
-    <script src="js/main.js"></script>
+    <script src="/js/audio.js"></script>
+    <script src="/js/animations.js"></script>
+    <script src="/js/main_v2.js"></script>
 
-<<<<<<< HEAD
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            /* --- GOOGLE DRIVE IMAGE DATA --- */
-            // Note: Use direct link format for Google Drive images:
-            // https://lh3.googleusercontent.com/u/0/d/IMAGE_ID
-            // OR https://drive.google.com/uc?id=IMAGE_ID
+    <script type="module" src="/supabaseClient.js"></script>
+    <script type="module" src="/gallery-dynamic.js"></script>
+    <script type="module" src="/js/gallery-hero.js"></script>
+    <script type="module" src="/js/gallery-upload.js"></script>
+    <script type="module" src="/js/force-render-gallery.js"></script>
+    <script type="module" src="/js/gallery-safe-enhancements.js"></script>
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.8.0/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.8.0/firebase-analytics.js";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
 
-            const galleryData = {
-                day1: [
-                    "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1514525253344-96737431e78c?q=80&w=1000"
-                ],
-                day2: [
-                    "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1520110120185-8128e7a441b1?q=80&w=1000"
-                ],
-                day3: [
-                    "https://images.unsplash.com/photo-1459749411177-042180ce6742?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1505236858219-8359eb29e3a9?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1496337589254-7e19d01ced44?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1482575832494-771f74bf6857?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=1000"
-                ],
-                highlights: [
-                    "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1459749411177-042180ce6742?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=1000",
-                    "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?q=80&w=1000"
-                ]
-            };
+        // Your web app's Firebase configuration
+        // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+        const firebaseConfig = {
+            apiKey: "AIzaSyCndzPzdZ00BAMSzWAQ-vF87LGbayCiDBE",
+            authDomain: "dhruva-2026-b548e.firebaseapp.com",
+            projectId: "dhruva-2026-b548e",
+            storageBucket: "dhruva-2026-b548e.firebasestorage.app",
+            messagingSenderId: "734294509036",
+            appId: "1:734294509036:web:25a3678e23fcc42d1fecc9",
+            measurementId: "G-ZKM5Z7VH4D"
+        };
 
-            const allImages = [...galleryData.day1, ...galleryData.day2, ...galleryData.day3, ...galleryData.highlights];
-
-            /* --- HERO CONTROLLER --- */
-            const heroContainer = document.getElementById('hero-slides-container');
-            const shuffleArray = (array) => array.sort(() => Math.random() - 0.5);
-            const heroImages = shuffleArray([...allImages]).slice(0, 10);
-            let currentHeroIndex = 0;
-            let heroInterval;
-
-            const initHero = () => {
-                heroImages.forEach((src, index) => {
-                    const slide = document.createElement('div');
-                    slide.className = `hero-slide ${index === 0 ? 'active' : ''}`;
-                    slide.style.backgroundImage = `url('${src}')`;
-                    heroContainer.appendChild(slide);
-                });
-                startHeroSlideshow();
-            };
-
-            const startHeroSlideshow = () => {
-                heroInterval = setInterval(() => {
-                    const slides = document.querySelectorAll('.hero-slide');
-                    slides[currentHeroIndex].classList.remove('active');
-                    currentHeroIndex = (currentHeroIndex + 1) % slides.length;
-                    slides[currentHeroIndex].classList.add('active');
-                }, 5000);
-            };
-
-            const heroSec = document.getElementById('hero-slideshow');
-            heroSec.addEventListener('mouseenter', () => clearInterval(heroInterval));
-            heroSec.addEventListener('mouseleave', () => startHeroSlideshow());
-
-            /* --- ROWS CONTROLLER --- */
-            const createGalleryItem = (src, categoryImages, index) => {
-                const item = document.createElement('div');
-                item.className = 'gallery-item';
-                item.innerHTML = `<img src="${src}" alt="Gallery image" loading="lazy">`;
-                item.addEventListener('click', () => openLightbox(src, categoryImages, index));
-                return item;
-            };
-
-            const populateRows = () => {
-                Object.keys(galleryData).forEach(key => {
-                    const slider = document.getElementById(`slider-${key}`);
-                    galleryData[key].forEach((src, index) => {
-                        slider.appendChild(createGalleryItem(src, galleryData[key], index));
-                    });
-                });
-            };
-
-            /* --- NAVIGATION --- */
-            window.scrollRow = (id, direction) => {
-                const slider = document.getElementById(id);
-                const scrollAmount = slider.clientWidth * 0.8;
-                slider.scrollBy({
-                    left: direction * scrollAmount,
-                    behavior: 'smooth'
-                });
-            };
-
-            /* --- LIGHTBOX CONTROLLER --- */
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            const closeBtn = document.querySelector('.lightbox-close');
-            const prevBtn = document.querySelector('.lightbox-prev');
-            const nextBtn = document.querySelector('.lightbox-next');
-
-            let currentLightboxImages = [];
-            let currentLightboxIndex = 0;
-
-            const openLightbox = (src, images, index) => {
-                currentLightboxImages = images;
-                currentLightboxIndex = index;
-                updateLightbox();
-                lightbox.style.display = 'flex';
-                document.body.style.overflow = 'hidden';
-            };
-
-            const updateLightbox = () => {
-                lightboxImg.src = currentLightboxImages[currentLightboxIndex];
-            };
-
-            closeBtn.addEventListener('click', () => {
-                lightbox.style.display = 'none';
-                document.body.style.overflow = 'auto';
-            });
-
-            prevBtn.addEventListener('click', () => {
-                currentLightboxIndex = (currentLightboxIndex - 1 + currentLightboxImages.length) % currentLightboxImages.length;
-                updateLightbox();
-            });
-
-            nextBtn.addEventListener('click', () => {
-                currentLightboxIndex = (currentLightboxIndex + 1) % currentLightboxImages.length;
-                updateLightbox();
-            });
-
-            lightbox.addEventListener('click', (e) => {
-                if (e.target === lightbox) closeBtn.click();
-            });
-
-            /* --- INITIALIZE --- */
-            initHero();
-            populateRows();
-        });
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
     </script>
-=======
-    <script type="module" src="./supabaseClient.js"></script>
-    <script type="module" src="./gallery-dynamic.js"></script>
-    <script type="module" src="js/gallery-hero.js"></script>
-    <script type="module" src="js/gallery-upload.js"></script>
-    <script type="module" src="js/force-render-gallery.js"></script>
-    <script type="module" src="js/gallery-safe-enhancements.js"></script>
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 </body>
 
 </html>

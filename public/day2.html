@@ -4,24 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DAY 1 — THE SIGNAL</title>
+    <title>DAY 2 — THE BREACH</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;700&family=Orbitron:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/logo.css">
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="stylesheet" href="/css/animations.css">
+    <link rel="stylesheet" href="/css/logo.css">
+    <link rel="stylesheet" href="/css/main.css">
     <style>
-        /* --- SCOPED DAY 1 STYLES --- */
+        /* --- SCOPED DAY 2 STYLES --- */
         :root {
-            --day1-red: #ff1a1a;
-            --day1-red-glow: rgba(255, 26, 26, 0.6);
-            --day1-dark: #0a0a0a;
+            --day2-red: #ff0000;
+            --day2-red-glow: rgba(255, 0, 0, 0.7);
+            --day2-dark: #050000;
             --accent-red: #e50914;
-            /* Netflix Red */
         }
 
         body {
@@ -38,9 +37,9 @@
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            width: 100vw;
+            width: 100%;
             height: 100vh;
-            background: radial-gradient(circle, rgba(139, 0, 0, 0.15) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(150, 0, 0, 0.2) 0%, transparent 70%);
             pointer-events: none;
             z-index: 2;
             opacity: 0;
@@ -68,11 +67,11 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: url('assets/images/DAY 1 image.jpeg');
+            background-image: url('/assets/images/DAY 2 image.jpeg');
             background-size: cover;
             background-position: center;
-            opacity: 0.3;
-            filter: grayscale(100%) sepia(100%) hue-rotate(-50deg) saturate(300%) contrast(150%);
+            opacity: 0.4;
+            filter: grayscale(100%) brightness(0.5) contrast(150%) sepia(100%) hue-rotate(-50deg) saturate(500%);
             z-index: -1;
         }
 
@@ -88,7 +87,7 @@
             letter-spacing: 15px;
             text-transform: uppercase;
             margin: 0;
-            text-shadow: 0 0 30px var(--day1-red-glow);
+            text-shadow: 0 0 40px var(--day2-red-glow);
             animation: heroReveal 2s ease-out forwards;
             opacity: 0;
         }
@@ -96,7 +95,7 @@
         .chapter-subtitle {
             font-family: var(--font-mono);
             font-size: 1rem;
-            color: var(--day1-red);
+            color: var(--day2-red);
             letter-spacing: 5px;
             margin-top: 10px;
             animation: fadeInUp 1s ease-out 0.5s forwards;
@@ -106,8 +105,8 @@
         @keyframes heroReveal {
             0% {
                 opacity: 0;
-                transform: scale(1.1);
-                filter: blur(10px);
+                transform: scale(1.15);
+                filter: blur(15px);
             }
 
             100% {
@@ -128,16 +127,16 @@
             left: 50%;
             top: 0;
             bottom: 0;
-            width: 2px;
-            background: linear-gradient(to bottom, transparent, var(--day1-red), transparent);
-            box-shadow: 0 0 15px var(--day1-red-glow);
+            width: 3px;
+            background: linear-gradient(to bottom, transparent, var(--day2-red), transparent);
+            box-shadow: 0 0 20px var(--day2-red-glow);
             transform: translateX(-50%);
         }
 
         .day-narrative {
             text-align: center;
             font-family: var(--font-body);
-            color: #888;
+            color: #aaa;
             font-style: italic;
             margin-bottom: 80px;
             font-size: 1.2rem;
@@ -145,22 +144,21 @@
         }
 
         .event-card {
-            background: rgba(10, 10, 10, 0.8);
-            border: 1px solid rgba(255, 26, 26, 0.2);
+            background: rgba(5, 0, 0, 0.9);
+            border: 1px solid rgba(255, 0, 0, 0.3);
             padding: 35px;
             position: relative;
             transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
-            backdrop-filter: blur(15px);
+            backdrop-filter: blur(20px);
             overflow: hidden;
-            border-radius: 4px;
-            /* subtle modern feel */
+            border-radius: 2px;
         }
 
         .event-card:hover {
-            transform: scale(1.05) translateY(-5px);
-            border-color: var(--day1-red);
-            box-shadow: 0 0 40px rgba(255, 26, 26, 0.4);
-            background: rgba(20, 0, 0, 0.9);
+            transform: scale(1.06) translateY(-8px);
+            border-color: var(--day2-red);
+            box-shadow: 0 0 50px rgba(255, 0, 0, 0.5);
+            background: rgba(30, 0, 0, 0.95);
         }
 
         .card-content h3 {
@@ -173,14 +171,14 @@
         }
 
         .event-card:hover h3 {
-            color: var(--day1-red);
-            text-shadow: 0 0 20px var(--day1-red-glow);
-            letter-spacing: 6px;
+            color: var(--day2-red);
+            text-shadow: 0 0 25px var(--day2-red-glow);
+            letter-spacing: 7px;
         }
 
         .event-time {
             font-family: var(--font-heading);
-            color: var(--day1-red);
+            color: var(--day2-red);
             font-size: 1.2rem;
             margin-bottom: 10px;
             display: block;
@@ -188,45 +186,49 @@
 
         /* Shapes & Glitch */
         .shape-1 {
-            clip-path: polygon(3% 0%, 100% 1%, 97% 100%, 0% 98%);
+            clip-path: polygon(5% 0%, 100% 2%, 95% 100%, 0% 95%);
         }
 
         .shape-2 {
-            clip-path: polygon(0% 2%, 98% 0%, 100% 97%, 2% 100%);
+            clip-path: polygon(1% 5%, 95% 0%, 100% 95%, 4% 100%);
         }
 
         .shape-3 {
-            clip-path: polygon(2% 2%, 97% 3%, 98% 98%, 3% 97%);
+            clip-path: polygon(3% 3%, 97% 0%, 98% 97%, 1% 100%);
         }
 
-        @keyframes glitchSkew {
+        @keyframes glitchSkewDay2 {
             0% {
-                transform: skew(0deg);
+                transform: skew(0deg) translate(0);
+            }
+
+            10% {
+                transform: skew(3deg) translate(2px);
             }
 
             20% {
-                transform: skew(2deg);
+                transform: skew(-3deg) translate(-2px);
+            }
+
+            30% {
+                transform: skew(1deg) translate(1px);
             }
 
             40% {
-                transform: skew(-2deg);
+                transform: skew(-1deg) translate(-1px);
             }
 
-            60% {
-                transform: skew(1deg);
-            }
-
-            80% {
-                transform: skew(-1deg);
+            50% {
+                transform: skew(0deg) translate(0);
             }
 
             100% {
-                transform: skew(0deg);
+                transform: skew(0deg) translate(0);
             }
         }
 
         .event-card:hover {
-            animation: glitchSkew 0.4s infinite alternate;
+            animation: glitchSkewDay2 0.3s infinite alternate;
         }
 
 
@@ -235,7 +237,7 @@
         @media (max-width: 768px) {
             .chapter-title {
                 font-size: 2.5rem;
-                letter-spacing: 8px;
+                letter-spacing: 10px;
             }
 
             .timeline-line {
@@ -261,7 +263,6 @@
     <canvas id="ash-canvas"></canvas>
     <div id="lightning-overlay"></div>
 
-
     <nav id="navbar" class="navbar">
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
@@ -278,7 +279,7 @@
     <div id="audio-control" class="audio-control">
         <button id="mute-btn" aria-label="Toggle Sound"
             style="background: none; border: none; padding: 0; cursor: pointer; width: 100%; height: 100%;">
-            <img src="assets/images/audio on.png" alt="Audio On" class="sound-img on">
+            <img src="/assets/images/audio on.png" alt="Audio On" class="sound-img on">
         </button>
     </div>
 
@@ -289,8 +290,8 @@
         <section class="day-hero">
             <div class="hero-bg"></div>
             <div class="hero-content">
-                <p class="chapter-subtitle">DAY 1</p>
-                <h1 class="chapter-title">THE SIGNAL</h1>
+                <p class="chapter-subtitle">DAY 2</p>
+                <h1 class="chapter-title">THE BREACH</h1>
             </div>
             <div class="hero-overlay"></div>
         </section>
@@ -298,138 +299,76 @@
         <!-- SECTION 2: TIMELINE -->
         <section id="timeline" class="timeline-section">
             <div class="timeline-line"></div>
-            <div class="day-container" id="day-1">
-                <div class="day-narrative">The first signal detected... Something has begun...</div>
-<<<<<<< HEAD
-
+            <div class="day-container" id="day-2">
+                <div class="day-narrative">The gate has been opened. Chaos ensues...</div>
                 <div class="event-node left">
                     <div class="event-time">08:30 AM</div>
-                    <div class="event-card shape-1" data-event-id="robo-race">
+                    <div class="event-card shape-1" data-event-id="granth-dindi">
                         <div class="card-content">
-                            <h3>ROBO RACE</h3>
-                            <p>ACADEMIC BUILDING</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="event-node right">
-                    <div class="event-time">08:30 AM</div>
-                    <div class="event-card shape-2" data-event-id="cinema-day">
-                        <div class="card-content">
-                            <h3>CINEMA DAY</h3>
+                            <h3>GRANTH DINDI & TRADITIONAL DAY</h3>
                             <p>LIBRARY & PARKING</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="event-node left">
-                    <div class="event-time">11:00 AM</div>
-                    <div class="event-card-wrapper" data-event-id="hackathon">
-                        <div class="event-card shape-3" data-event-id="hackathon">
-                            <div class="card-content">
-                                <h3>HACKATHON</h3>
-                                <p>PPCRC</p>
-                            </div>
                         </div>
                     </div>
                 </div>
 
                 <div class="event-node right">
                     <div class="event-time">11:30 AM</div>
-                    <div class="event-card shape-1" data-event-id="treasure-hunt">
+                    <div class="event-card shape-2" data-event-id="dhwani">
                         <div class="card-content">
-                            <h3>TREASURE HUNT</h3>
-                            <p>WHOLE CAMPUS</p>
+                            <h3>DHWANI</h3>
+                            <p>ACADEMIC BLOCK (GF)</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="event-node left">
-                    <div class="event-time">02:00 PM</div>
-                    <div class="event-card shape-2" data-event-id="ewaste-craft">
+                    <div class="event-time">01:30 PM</div>
+                    <div class="event-card shape-3" data-event-id="code-to-crack">
                         <div class="card-content">
-                            <h3>E-WASTE TO CRAFT</h3>
-                            <p>1ST FLOOR, D SECTION</p>
+                            <h3>CODE TO CRACK</h3>
+                            <p>A-213</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="event-node right">
-                    <div class="event-time">02:00 PM</div>
-                    <div class="event-card shape-3" data-event-id="bgmi">
+                    <div class="event-time">04:00 PM</div>
+                    <div class="event-card shape-1" data-event-id="flash-mob">
                         <div class="card-content">
-                            <h3>BGMI</h3>
-                            <p>A-214</p>
+                            <h3>FLASH MOB</h3>
+                            <p>PARKING SPACE</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="event-node left">
-                    <div class="event-time">06:00 PM</div>
-                    <div class="event-card shape-1" data-event-id="mehfil">
+                    <div class="event-time">05:30 PM</div>
+                    <div class="event-card shape-2" data-event-id="band-wars">
                         <div class="card-content">
-                            <h3>MEHFIL</h3>
-                            <p>AMPHITHEATER</p>
+                            <h3>BAND WARS</h3>
+                            <p>STAGE</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="event-node right">
-                    <div class="event-time">ONLINE</div>
-                    <div class="event-card shape-2" data-event-id="valorant">
+                    <div class="event-time">07:00 PM</div>
+                    <div class="event-card shape-3" data-event-id="external-band">
                         <div class="card-content">
-                            <h3>VALORANT</h3>
-                            <p>ONLINE</p>
+                            <h3>EXTERNAL BAND PERFORMANCE</h3>
+                            <p>STAGE</p>
                         </div>
                     </div>
                 </div>
-=======
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
             </div>
         </section>
 
         <!-- EVENT MODALS (STATIC) -->
-<<<<<<< HEAD
-        <div class="modal-overlay" data-event-id="robo-race">
+        <div class="modal-overlay" data-event-id="granth-dindi">
             <div class="modal-content">
                 <button class="modal-close">&times;</button>
                 <div class="modal-body">
-                    <h2>ROBO RACE</h2>
-                    <div class="modal-info">
-                        <p><strong>TIME:</strong> 08:30 AM</p>
-                        <p><strong>VENUE:</strong> GROUND FLOOR, ACADEMIC BUILDING</p>
-                        <div class="modal-coords">
-                            <div class="coord-group">
-                                <h4>STUDENT COORDINATORS</h4>
-                                <ul>
-                                    <li>Sameer Patil <br> <span style="font-size: 0.8rem; color: #888;">+91 98232
-                                            81870</span></li>
-                                    <li>Krutik Patil <br> <span style="font-size: 0.8rem; color: #888;">+91 91724
-                                            46851</span></li>
-                                    <li>Kartik Patil <br> <span style="font-size: 0.8rem; color: #888;">+91 86696
-                                            09347</span></li>
-                                </ul>
-                            </div>
-                            <div class="coord-group">
-                                <h4>FACULTY COORDINATORS</h4>
-                                <ul>
-                                    <li>Prof. Ashwini Kulkarni</li>
-                                    <li>Prof. Anjali Jagtap</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSc61yP6lHJzQO7tifFUgy2t43uIC9SSns9cctv520zYIyuBiQ/viewform"
-                        target="_blank" class="register-btn">REGISTER NOW</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal-overlay" data-event-id="cinema-day">
-            <div class="modal-content">
-                <button class="modal-close">&times;</button>
-                <div class="modal-body">
-                    <h2>CINEMA DAY</h2>
+                    <h2>GRANTH DINDI & TRADITIONAL DAY</h2>
                     <div class="modal-info">
                         <p><strong>TIME:</strong> 08:30 AM</p>
                         <p><strong>VENUE:</strong> LIBRARY & PARKING SPACE</p>
@@ -437,15 +376,17 @@
                             <div class="coord-group">
                                 <h4>STUDENT COORDINATORS</h4>
                                 <ul>
-                                    <li>Atharv Bodhane <br> <span style="font-size: 0.8rem; color: #888;">+91 78756
-                                            76692</span></li>
+                                    <li>Geeta Dhumane <br> <span style="font-size: 0.8rem; color: #888;">+91 97672
+                                            17978</span></li>
+                                    <li>Shravani Mahale <br> <span style="font-size: 0.8rem; color: #888;">+91 83085
+                                            98045</span></li>
                                 </ul>
                             </div>
                             <div class="coord-group">
                                 <h4>FACULTY COORDINATORS</h4>
                                 <ul>
-                                    <li>Prof. Mahadevi Namose</li>
-                                    <li>Prof. Pallavi Yevale</li>
+                                    <li>Mr. Prabodhan Sawant</li>
+                                    <li>Prof. Amit Kasar</li>
                                 </ul>
                             </div>
                         </div>
@@ -456,191 +397,108 @@
             </div>
         </div>
 
-        <div class="modal-overlay" data-event-id="hackathon">
+        <div class="modal-overlay" data-event-id="dhwani">
             <div class="modal-content">
                 <button class="modal-close">&times;</button>
                 <div class="modal-body">
-                    <h2>HACKATHON</h2>
-                    <div class="modal-info">
-                        <p><strong>TIME:</strong> 11:00 AM</p>
-                        <p><strong>VENUE:</strong> PPCRC</p>
-                        <div class="modal-coords">
-                            <div class="coord-group">
-                                <h4>STUDENT COORDINATORS</h4>
-                                <ul>
-                                    <li>Tushar Kedar <br> <span style="font-size: 0.8rem; color: #888;">+91 88055
-                                            04538</span></li>
-                                    <li>Aditya Sonar <br> <span style="font-size: 0.8rem; color: #888;">+91 93223
-                                            49860</span></li>
-                                </ul>
-                            </div>
-                            <div class="coord-group">
-                                <h4>FACULTY COORDINATORS</h4>
-                                <ul>
-                                    <li>Dr. Risil Chhatrala</li>
-                                    <li>Dr. Deptii Chaudhari</li>
-                                    <li>Prof. Santosh Ambare</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeFRRzpWruE0nLq0rA5BsEDTITMhf6GQ3iL7Ll3nJpsNDUEWg/viewform"
-                        target="_blank" class="register-btn">REGISTER NOW</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal-overlay" data-event-id="treasure-hunt">
-            <div class="modal-content">
-                <button class="modal-close">&times;</button>
-                <div class="modal-body">
-                    <h2>TREASURE HUNT</h2>
+                    <h2>DHWANI</h2>
                     <div class="modal-info">
                         <p><strong>TIME:</strong> 11:30 AM</p>
-                        <p><strong>VENUE:</strong> WHOLE CAMPUS</p>
+                        <p><strong>VENUE:</strong> ACADEMIC BLOCK (GF)</p>
                         <div class="modal-coords">
                             <div class="coord-group">
                                 <h4>STUDENT COORDINATORS</h4>
                                 <ul>
-                                    <li>Chaitanya Patil <br> <span style="font-size: 0.8rem; color: #888;">+91 95799
-                                            25216</span></li>
-                                    <li>Ved Khairnar <br> <span style="font-size: 0.8rem; color: #888;">+91 92841
-                                            88097</span></li>
+                                    <li>Vedant Mali <br> <span style="font-size: 0.8rem; color: #888;">+91 81497
+                                            44530</span></li>
+                                    <li>Sarvardhyna Jadhav <br> <span style="font-size: 0.8rem; color: #888;">+91
+                                            88301
+                                            26138</span></li>
+                                    <li>Vaibhavi Shaha <br> <span style="font-size: 0.8rem; color: #888;">+91 86692
+                                            96851</span></li>
                                 </ul>
                             </div>
                             <div class="coord-group">
                                 <h4>FACULTY COORDINATORS</h4>
                                 <ul>
-                                    <li>Dr. Prateeksha Chouksey</li>
-                                    <li>Prof. Prachi Taman</li>
+                                    <li>Prof. Mahesh Waghmare</li>
+                                    <li>Mr. Swapnil Khambayat</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdgy1PBS3M1alB0xSUQBO37utYNVBVJRuWDgHBfQGgPhmaWJg/viewform"
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdCPM54eF0pv6SCuLyXjprVC3SDYwwNVhkWbvNMH_8r-NGFtg/viewform"
                         target="_blank" class="register-btn">REGISTER NOW</a>
                 </div>
             </div>
         </div>
 
-        <div class="modal-overlay" data-event-id="ewaste-craft">
+        <div class="modal-overlay" data-event-id="code-to-crack">
             <div class="modal-content">
                 <button class="modal-close">&times;</button>
                 <div class="modal-body">
-                    <h2>E-WASTE TO CRAFT</h2>
+                    <h2>CODE TO CRACK</h2>
                     <div class="modal-info">
-                        <p><strong>TIME:</strong> 02:00 PM</p>
-                        <p><strong>VENUE:</strong> 1ST FLOOR, D SECTION</p>
+                        <p><strong>TIME:</strong> 01:30 PM</p>
+                        <p><strong>VENUE:</strong> A-213</p>
                         <div class="modal-coords">
                             <div class="coord-group">
                                 <h4>STUDENT COORDINATORS</h4>
                                 <ul>
-                                    <li>Soham Mali <br> <span style="font-size: 0.8rem; color: #888;">+91 91293
-                                            03153</span></li>
+                                    <li>Rishiraj Awasthi <br> <span style="font-size: 0.8rem; color: #888;">+91
+                                            93736
+                                            24210</span></li>
+                                    <li>Vallabh Kulkarni <br> <span style="font-size: 0.8rem; color: #888;">+91
+                                            96996
+                                            48440</span></li>
+                                    <li>Rudra More <br> <span style="font-size: 0.8rem; color: #888;">+91 98346
+                                            83813</span></li>
                                 </ul>
                             </div>
                             <div class="coord-group">
                                 <h4>FACULTY COORDINATORS</h4>
                                 <ul>
-                                    <li>Prof. Bhagyashri Thorat</li>
+                                    <li>Dr. Deepak Uplaonkar</li>
+                                    <li>Dr. Tarun Kumar</li>
+                                    <li>Prof. Bhavana Tayde</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSesvRjBswUPEIkXMBw56BkJsV8l4V5-vHqCxq8zAc8gc5rfgQ/viewform"
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfq01aHVqijVa0Er2bigKBe4VbDOhl1hoMZ36ZWPnorNUw98Q/viewform"
                         target="_blank" class="register-btn">REGISTER NOW</a>
                 </div>
             </div>
         </div>
 
-        <div class="modal-overlay" data-event-id="bgmi">
+        <div class="modal-overlay" data-event-id="flash-mob">
             <div class="modal-content">
                 <button class="modal-close">&times;</button>
                 <div class="modal-body">
-                    <h2>BGMI</h2>
+                    <h2>FLASH MOB</h2>
                     <div class="modal-info">
-                        <p><strong>TIME:</strong> 02:00 PM</p>
-                        <p><strong>VENUE:</strong> A-214</p>
+                        <p><strong>TIME:</strong> 04:00 PM</p>
+                        <p><strong>VENUE:</strong> PARKING SPACE</p>
                         <div class="modal-coords">
                             <div class="coord-group">
                                 <h4>STUDENT COORDINATORS</h4>
                                 <ul>
-                                    <li>Atharva Baviskar <br> <span style="font-size: 0.8rem; color: #888;">+91 74988
-                                            75334</span></li>
-                                    <li>Siddhant Kulkarni <br> <span style="font-size: 0.8rem; color: #888;">+91 86685
-                                            40385</span></li>
+                                    <li>Diksha Kalambe <br> <span style="font-size: 0.8rem; color: #888;">+91 93223
+                                            97519</span></li>
+                                    <li>Lokesh Lanjewar <br> <span style="font-size: 0.8rem; color: #888;">+91 84088
+                                            70310</span></li>
+                                    <li>Arohi Kanawade <br> <span style="font-size: 0.8rem; color: #888;">+91 84461
+                                            63685</span></li>
+                                    <li>Sakshi Kulkarni <br> <span style="font-size: 0.8rem; color: #888;">+91 92732
+                                            57693</span></li>
                                 </ul>
                             </div>
                             <div class="coord-group">
                                 <h4>FACULTY COORDINATORS</h4>
                                 <ul>
-                                    <li>Prof. Sujata Virulkar</li>
-                                    <li>Dr. Shewta Jain</li>
-                                    <li>Prof. Harshali Chaudhari</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf4R6M6xaPs414oI7nDaSRqBiYo8zqyXPVZFB3TbdBtx_gvSA/viewform"
-                        target="_blank" class="register-btn">REGISTER NOW</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal-overlay" data-event-id="valorant">
-            <div class="modal-content">
-                <button class="modal-close">&times;</button>
-                <div class="modal-body">
-                    <h2>VALORANT</h2>
-                    <div class="modal-info">
-                        <p><strong>TIME:</strong> Not specified</p>
-                        <p><strong>VENUE:</strong> ONLINE</p>
-                        <div class="modal-coords">
-                            <div class="coord-group">
-                                <h4>STUDENT COORDINATORS</h4>
-                                <ul>
-                                    <li>Vedant Gosavi <br> <span style="font-size: 0.8rem; color: #888;">+91 91680
-                                            78944</span></li>
-                                </ul>
-                            </div>
-                            <div class="coord-group">
-                                <h4>FACULTY COORDINATORS</h4>
-                                <ul>
-                                    <li>Prof. Gaurav Malode</li>
-                                    <li>Prof. Pravin Aher</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwVxERfU5fOefBQC0Htla1d3r1ikFH5WAZhx3RLlEwkX8D8A/viewform"
-                        target="_blank" class="register-btn">REGISTER NOW</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal-overlay" data-event-id="mehfil">
-            <div class="modal-content">
-                <button class="modal-close">&times;</button>
-                <div class="modal-body">
-                    <h2>MEHFIL</h2>
-                    <div class="modal-info">
-                        <p><strong>TIME:</strong> 06:00 PM</p>
-                        <p><strong>VENUE:</strong> AMPHITHEATER</p>
-                        <div class="modal-coords">
-                            <div class="coord-group">
-                                <h4>STUDENT COORDINATORS</h4>
-                                <ul>
-                                    <li>Viraj Pandit <br> <span style="font-size: 0.8rem; color: #888;">+91 73853
-                                            34879</span></li>
-                                    <li>Daresh Andholkar <br> <span style="font-size: 0.8rem; color: #888;">+91 70587
-                                            28353</span></li>
-                                </ul>
-                            </div>
-                            <div class="coord-group">
-                                <h4>FACULTY COORDINATORS</h4>
-                                <ul>
-                                    <li>Prof. Prakash Kshirsagar</li>
-                                    <li>Prof. Prashant Sakunde</li>
+                                    <li>Prof. Dia Magnani</li>
+                                    <li>Prof. Kimi Ramteke</li>
+                                    <li>Dr. Smita Nande</li>
                                 </ul>
                             </div>
                         </div>
@@ -650,9 +508,68 @@
                 </div>
             </div>
         </div>
-=======
-        <!-- EVENT MODALS (DYNAMICALLY LOADED) -->
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
+
+        <div class="modal-overlay" data-event-id="band-wars">
+            <div class="modal-content">
+                <button class="modal-close">&times;</button>
+                <div class="modal-body">
+                    <h2>BAND WARS</h2>
+                    <div class="modal-info">
+                        <p><strong>TIME:</strong> 05:30 PM</p>
+                        <p><strong>VENUE:</strong> STAGE</p>
+                        <div class="modal-coords">
+                            <div class="coord-group">
+                                <h4>STUDENT COORDINATORS</h4>
+                                <ul>
+                                    <li>Yasharth Srivastava <br> <span style="font-size: 0.8rem; color: #888;">+91
+                                            93763
+                                            01696</span></li>
+                                </ul>
+                            </div>
+                            <div class="coord-group">
+                                <h4>FACULTY COORDINATORS</h4>
+                                <ul>
+                                    <li>Prof. Sarang Saoji</li>
+                                    <li>Prof. Mandar Datar</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="register-btn disabled">ENTRIES CLOSED</a>
+                    <p class="reg-helper-text">Registrations for this event are no longer open.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-overlay" data-event-id="external-band">
+            <div class="modal-content">
+                <button class="modal-close">&times;</button>
+                <div class="modal-body">
+                    <h2>EXTERNAL BAND PERFORMANCE</h2>
+                    <div class="modal-info">
+                        <p><strong>TIME:</strong> 07:00 PM</p>
+                        <p><strong>VENUE:</strong> STAGE</p>
+                        <div class="modal-coords">
+                            <div class="coord-group">
+                                <h4>STUDENT COORDINATORS</h4>
+                                <ul>
+                                    <li>Dhruv Deore <br> <span style="font-size: 0.8rem; color: #888;">+91 82378
+                                            44479</span></li>
+                                </ul>
+                            </div>
+                            <div class="coord-group">
+                                <h4>FACULTY COORDINATORS</h4>
+                                <ul>
+                                    <li>—</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="register-btn disabled">ENTRIES CLOSED</a>
+                    <p class="reg-helper-text">Registrations for this event are no longer open.</p>
+                </div>
+            </div>
+        </div>
 
         <!-- PREMIUM CINEMATIC FOOTER -->
         <footer class="cinematic-footer">
@@ -665,7 +582,7 @@
                         <a href="https://www.isquareit.edu.in/" target="_blank" rel="noopener noreferrer"
                             class="footer-logo-link">
                             <div class="footer-logo-circle">
-                                <img src="assets/images/I²IT-Logo-New.png" alt="Logo" loading="lazy">
+                                <img src="/assets/images/I²IT-Logo-New.png" alt="Logo" loading="lazy">
                             </div>
                         </a>
                     </div>
@@ -677,7 +594,7 @@
                 <!-- CENTER SECTION: BRANDING -->
                 <div class="footer-section footer-center">
                     <h2 class="footer-title">DHRUVA 2026</h2>
-                    <p class="footer-tagline">Enter the Upside Down</p>
+                    <p class="footer-tagline">Bridging Dimensions Through Code</p>
                     <div class="footer-divider"></div>
                     <p class="footer-craft">Crafted with ❤️ by the DHRUVA Tech Team</p>
                 </div>
@@ -686,13 +603,6 @@
                 <div class="footer-section footer-right">
                     <h3>Connect With Us</h3>
                     <div class="social-icons">
-                        <a href="#" class="social-link" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24">
-                                <path
-                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
-                                    fill="currentColor" />
-                            </svg>
-                        </a>
                         <a href="https://www.instagram.com/i2it.dhruva" class="social-link" aria-label="Instagram"
                             target="_blank">
                             <svg viewBox="0 0 24 24">
@@ -701,17 +611,20 @@
                                     fill="currentColor" />
                             </svg>
                         </a>
-                        <a href="#" class="social-link" aria-label="GitHub">
-                            <svg viewBox="0 0 24 24">
-                                <path
-                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.042-1.416-4.042-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
-                                    fill="currentColor" />
-                            </svg>
-                        </a>
                     </div>
                     <div class="footer-contact-info">
                         <a href="mailto:dhruva@isquareit.edu.in" class="footer-link-subtle">dhruva@isquareit.edu.in</a>
                         <a href="tel:+917020301029" class="footer-link-subtle">+91 7020301029</a>
+                    </div>
+                </div>
+
+                <!-- NEW SECTION: PORTAL ARCHITECTS -->
+                <div class="footer-section footer-developers">
+                    <h3>PORTAL ARCHITECTS</h3>
+                    <div class="footer-dev-card">
+                        <p class="dev-role">Full-Stack Developer</p>
+                        <p class="dev-name">Kshitij Renge</p>
+                        <p class="dev-phone">📞 +91 70307 35948</p>
                     </div>
                 </div>
             </div>
@@ -723,17 +636,14 @@
         </footer>
     </main>
 
-    <script src="js/audio.js"></script>
-    <script src="js/animations.js"></script>
-    <script src="js/main.js"></script>
-<<<<<<< HEAD
-=======
-    <script type="module" src="supabaseClient.js"></script>
-    <script type="module" src="js/events.js"></script>
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
+    <script src="/js/audio.js"></script>
+    <script src="/js/animations.js"></script>
+    <script src="/js/main_v2.js"></script>
+    <script type="module" src="/supabaseClient.js"></script>
+    <script type="module" src="/js/events.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // --- DAY 1 IDENTITY & ATMOSPHERE ---
+            // --- DAY 2 IDENTITY & ATMOSPHERE ---
             const ambientGlow = document.getElementById('red-ambient-glow');
             if (ambientGlow) {
                 setTimeout(() => {
@@ -741,28 +651,26 @@
                 }, 500);
             }
 
-            // --- RARE RED LIGHTNING ---
+            // --- RARE RED LIGHTNING (Day 2 Intensity: slightly higher frequency) ---
             const lightningOverlay = document.getElementById('lightning-overlay');
             const triggerLightning = () => {
                 if (!lightningOverlay) return;
 
-                // Rare chance for red lightning
-                if (Math.random() < 0.003) {
+                // Rare chance for red lightning (Increased from 0.003 to 0.005 for Day 2)
+                if (Math.random() < 0.005) {
                     lightningOverlay.style.transition = 'none';
-                    lightningOverlay.style.backgroundColor = 'rgba(255, 50, 50, 0.15)';
+                    lightningOverlay.style.backgroundColor = 'rgba(255, 0, 0, 0.5)';
                     lightningOverlay.style.opacity = '1';
 
                     setTimeout(() => {
                         lightningOverlay.style.transition = 'opacity 0.15s ease-out';
                         lightningOverlay.style.opacity = '0';
-                    }, 50 + Math.random() * 80);
+                    }, 50 + Math.random() * 120);
                 }
                 requestAnimationFrame(triggerLightning);
             };
             triggerLightning();
-<<<<<<< HEAD
-
-            // --- SCROLL REVEAL ---
+            // --- SCROLL REVEAL (Intersection Observer) ---
             const revealOptions = {
                 threshold: 0.1,
                 rootMargin: '0px 0px -50px 0px'
@@ -782,9 +690,30 @@
             document.querySelectorAll('.event-node').forEach(node => {
                 revealObserver.observe(node);
             });
-=======
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
         });
+    </script>
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.8.0/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.8.0/firebase-analytics.js";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
+
+        // Your web app's Firebase configuration
+        // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+        const firebaseConfig = {
+            apiKey: "AIzaSyCndzPzdZ00BAMSzWAQ-vF87LGbayCiDBE",
+            authDomain: "dhruva-2026-b548e.firebaseapp.com",
+            projectId: "dhruva-2026-b548e",
+            storageBucket: "dhruva-2026-b548e.firebasestorage.app",
+            messagingSenderId: "734294509036",
+            appId: "1:734294509036:web:25a3678e23fcc42d1fecc9",
+            measurementId: "G-ZKM5Z7VH4D"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
     </script>
 </body>
 

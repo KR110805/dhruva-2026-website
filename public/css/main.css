@@ -234,9 +234,6 @@
     width: 100%;
     height: 100%;
     opacity: 0.15;
-<<<<<<< HEAD
-    pointer-events: none;
-=======
     pointer-events: none !important;
 }
 
@@ -249,7 +246,6 @@ canvas,
 .hero-echo,
 #ash-canvas {
     pointer-events: none !important;
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 }
 
 #ash-canvas {
@@ -403,8 +399,6 @@ canvas,
     transition: background-color 0.1s ease-out;
 }
 
-<<<<<<< HEAD
-=======
 /* --- GALLERY CARD (Netflix Style) --- */
 .gallery-card {
     position: relative;
@@ -481,7 +475,6 @@ canvas,
     font-family: 'Orbitron', sans-serif;
 }
 
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 /* --- PARTICLES --- */
 .particles {
     position: absolute;
@@ -638,30 +631,20 @@ canvas,
     margin-bottom: 60px;
     opacity: 0;
     /* Hidden initially for scroll reveal */
-<<<<<<< HEAD
-    transform: translateY(50px);
-    transition: all 0.8s ease-out;
-=======
     transform: translateY(50px) scale(0.95);
     transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
     filter: blur(10px);
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
     z-index: 5;
     /* Ensure nodes are above background effects */
 }
 
-<<<<<<< HEAD
-.event-node.visible {
-    opacity: 1;
-    transform: translateY(0);
-=======
 .event-node.visible,
 .event-node.reveal {
     opacity: 1;
     transform: translateY(0) scale(1);
     filter: blur(0);
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 }
+
 
 .event-node.left {
     left: 0;
@@ -1158,6 +1141,46 @@ body {
     color: var(--accent-color);
 }
 
+/* PORTAL ARCHITECTS Section */
+.footer-dev-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-left: 2px solid var(--accent-red);
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.footer-dev-card:hover {
+    background: rgba(220, 20, 60, 0.05);
+    border-color: rgba(220, 20, 60, 0.2);
+    transform: translateX(5px);
+}
+
+.footer-dev-card .dev-role {
+    font-family: var(--font-heading);
+    font-size: 0.7rem;
+    color: var(--accent-red);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.footer-dev-card .dev-name {
+    font-family: var(--font-cinematic);
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.footer-dev-card .dev-phone {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: #666;
+}
+
 /* BOTTOM BAR */
 .footer-bottom {
     margin-top: 60px;
@@ -1181,7 +1204,8 @@ body {
         flex-direction: column;
         align-items: center;
         text-align: center;
-        gap: 50px;
+        gap: 60px;
+        /* Increased gap for better separation */
     }
 
     .footer-left,
@@ -1200,7 +1224,8 @@ body {
     }
 
     .cinematic-footer {
-        padding: 40px 0 20px;
+        padding: 40px 0 200px;
+        /* Ample space to clear fixed popup */
     }
 }
 
@@ -1857,6 +1882,125 @@ body {
 }
 
 @media (max-width: 768px) {
+
+    /* ISSUE 1: Navbar horizontal scroll (Netflix Style) */
+    .navbar {
+        padding: 0.8rem 1.2rem;
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.7) 100%);
+        backdrop-filter: blur(10px);
+    }
+
+    /* Hide scrollbar for clean Netflix look */
+    .navbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .navbar {
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+        display: flex;
+        flex-direction: row;
+        /* Force horizontal */
+        padding: 0 5px;
+        list-style: none;
+    }
+
+    .nav-links li {
+        white-space: nowrap;
+        /* Prevent text wrapping */
+    }
+
+    .nav-links a {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+        opacity: 0.8;
+    }
+
+    /* ISSUE 2: Hero title & Logo scaling (Stranger Things style) */
+    .st-container {
+        transform: scale(0.8);
+        /* Scale down for mobile */
+        bottom: 15%;
+        /* Adjust position */
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .glitch-text,
+    .chapter-title {
+        font-size: 3rem !important;
+        /* Force smaller size */
+        letter-spacing: 5px !important;
+        line-height: 1.1 !important;
+        text-align: center;
+    }
+
+    .st-top {
+        font-size: 3.5rem !important;
+    }
+
+    .st-bottom {
+        font-size: 1.8rem !important;
+        margin: 0 10px !important;
+    }
+
+    .st-line {
+        max-width: 60px !important;
+    }
+
+    /* ISSUE 3: Hero section height & background optimization */
+    .hero-section,
+    .day-hero {
+        height: 70vh !important;
+        min-height: 500px;
+        background-position: center 20% !important;
+        /* Shift focus to top-center */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Red tint and contrast adjustments for better readability on mobile */
+    .hero-section::before,
+    .day-hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.4);
+        z-index: 1;
+    }
+
+    /* PERFORMANCE & AESTHETICS: Soften effects */
+    .crt-overlay {
+        opacity: 0.4;
+        /* Soften scanlines */
+    }
+
+    .particles {
+        opacity: 0.3;
+        /* Reduce particle intensity */
+    }
+
+    .vignette {
+        box-shadow: inset 0 0 150px rgba(0, 0, 0, 0.95);
+    }
+
+    .hero-echo {
+        filter: brightness(1.2) contrast(1.2) opacity(0.5);
+        /* Soften portal effect */
+    }
+
+    /* Modal Adjustments (Existing) */
     .modal-content {
         padding: 45px 25px;
         width: 92%;
@@ -1868,7 +2012,7 @@ body {
     }
 
     .modal-body h2 {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
 }
 

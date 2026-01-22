@@ -1,16 +1,9 @@
-<<<<<<< HEAD
-=======
 import { supabaseClient } from "../supabaseClient.js";
 
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 /* Photobooth Logic */
 document.addEventListener('DOMContentLoaded', () => {
     const video = document.getElementById('camera-stream');
     const captureBtn = document.getElementById('capture-btn');
-<<<<<<< HEAD
-    const downloadBtn = document.getElementById('download-btn');
-=======
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
     const snapshotGallery = document.getElementById('snapshot-gallery');
 
     let stream = null;
@@ -24,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
             console.log("Camera initialized");
         } catch (err) {
             console.error("Camera access denied:", err);
-            alert("Please allow camera access to use the Rift Photobooth.");
+            // alert("Please allow camera access to use the Rift Photobooth.");
         }
     }
 
@@ -32,11 +25,6 @@ document.addEventListener('DOMContentLoaded', () => {
         initCamera();
     }
 
-<<<<<<< HEAD
-    // Capture Snapshot
-    if (captureBtn) {
-        captureBtn.addEventListener('click', () => {
-=======
     // Load existing captures from Supabase
     async function loadCaptures() {
         try {
@@ -69,20 +57,21 @@ document.addEventListener('DOMContentLoaded', () => {
             link.download = `dhruva_rift_${Date.now()}.png`;
             link.click();
         });
-        if (snapshotGallery.firstChild) {
+        if (snapshotGallery && snapshotGallery.firstChild) {
             snapshotGallery.insertBefore(img, snapshotGallery.firstChild);
-        } else {
+        } else if (snapshotGallery) {
             snapshotGallery.appendChild(img);
         }
     }
 
-    loadCaptures();
+    if (snapshotGallery) {
+        loadCaptures();
+    }
 
     // Capture Snapshot
     if (captureBtn) {
         captureBtn.addEventListener('click', async () => {
             captureBtn.disabled = true;
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
             const canvas = document.createElement('canvas');
             canvas.width = video.videoWidth;
             canvas.height = video.videoHeight;
@@ -94,29 +83,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const dataUrl = canvas.toDataURL('image/png');
 
-<<<<<<< HEAD
-            // Add to gallery
-            const img = document.createElement('img');
-            img.src = dataUrl;
-            img.className = 'snapshot-item';
-
-            // Allow clicking on thumbnail to download/view
-            img.addEventListener('click', () => {
-                const link = document.createElement('a');
-                link.href = dataUrl;
-                link.download = `dhruva_rift_${Date.now()}.png`;
-                link.click();
-            });
-
-            if (snapshotGallery.firstChild) {
-                snapshotGallery.insertBefore(img, snapshotGallery.firstChild);
-            } else {
-                snapshotGallery.appendChild(img);
-            }
-=======
             // Add to gallery locally first
             addImgToGallery(dataUrl);
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)
 
             // Flash effect
             const overlay = document.getElementById('lightning-overlay');
@@ -128,11 +96,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     overlay.style.backgroundColor = 'rgba(220, 20, 60, 0)';
                 }, 50);
             }
-<<<<<<< HEAD
-        });
-    }
-});
-=======
 
             try {
                 // Upload to Supabase
@@ -167,5 +130,3 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
-
->>>>>>> 4ebf57a (Initial commit: Dhruva 2026 website)

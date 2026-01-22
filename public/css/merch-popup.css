@@ -113,19 +113,20 @@
 /* Mobile Adjustments */
 @media (max-width: 768px) {
     #merch-popup {
-        bottom: 1.5rem;
-        right: 50%;
-        transform: translate(50%, 20px);
+        bottom: 20px;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%) translateY(20px);
     }
 
     #merch-popup.show {
-        transform: translate(50%, 0);
+        transform: translateX(-50%) translateY(0);
     }
 
     .merch-card {
-        width: 160px;
+        width: 140px;
+        /* Slightly smaller to be less obtrusive */
         animation: none;
-        /* No pulse on mobile */
     }
 }
 
