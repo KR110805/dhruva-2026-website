@@ -120,6 +120,6 @@ All visual references to Netflix series are used for thematic inspiration.
 
 # DHURVA 2026 🌌
 
-🔗 Live Website: https://www.dhruva.in.net/
+🔗 Live Website: https://dhruva-2026-b548e.web.app
 
 A cinematic, full-stack college cultural event website built from scratch.
