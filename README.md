@@ -117,3 +117,9 @@ All visual references to Netflix series are used for thematic inspiration.
 ## 🔗 Official Links
 - 🌐 College Website: https://www.isquareit.edu.in/
 - 📸 Instagram: https://www.instagram.com/i2it.dhruva
+
+# DHURVA 2026 🌌
+
+🔗 Live Website: https://www.dhruva.in.net/
+
+A cinematic, full-stack college cultural event website built from scratch.
